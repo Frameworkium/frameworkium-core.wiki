@@ -23,7 +23,7 @@ Running your mobile web tests using Appium on Sauce Labs is only slightly more i
 mvn clean verify -DsauceUser={username} -DsauceKey={accessKey} -Dplatform=ios -Dbrowser=safari -DplatformVersion=8.1 -DdeviceName="iPhone Simulator" 
 ```
 
-A full list of properties can be found on the [Properties](https://github.com/jvanderwee/bootstrapium/wiki/Properties) page.
+A full list of properties can be found on the [Command Line Interface](https://github.com/jvanderwee/bootstrapium/wiki/Command-Line-Interface) page.
 
 After running your tests, you can generate an [Allure](http://allure.qatools.ru) test report by simply running:
 
