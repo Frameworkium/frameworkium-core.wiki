@@ -9,7 +9,7 @@ Property | Description | Values
 ``` platform ```| The platform on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs and is mandatory when using Appium. | e.g. ``` windows ```, ``` ios ```, ``` android ```
 ``` platformVersion ```| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs and is mandatory when using Appium. | e.g. ``` 5.0 ```
 ``` sauceUser ```| Your Sauce Labs username. Mandatory if you wish to run on Sauce Labs. | 
-``` sauceKey ```| Your Sauce Labs username. Mandatory if you wish to run on Sauce Labs. | 
+``` sauceKey ```| Your Sauce Labs access key. Mandatory if you wish to run on Sauce Labs. | 
 ``` seleniumGridURL ```| The URL of your Selenium Grid hub. Mandatory if you wish to run your tests on your Selenium Grid. | e.g. ``` http://localhost:4444/wd/hub ```
 ``` threads ```| The number of threads to use. Defaults to 1 if not specified. | e.g. ``` 3 ```
 
@@ -29,5 +29,5 @@ mvn clean verify -Dbrowser=firefox -DbrowserVersion=34.0.5 -DseleniumGridURL=htt
 Running mobile web tests on iOS 8.0:
 
 ```bash
-mvn clean verify -DsauceUser=xxxxxx -DsauceKey=xxxxxxxxxxxxxx -Dplatform=ios -Dbrowser=safari -DplatformVersion=8.0 -DdeviceName="iPhone Simulator"
+mvn clean verify -DsauceUser={username} -DsauceKey={accessKey} -Dplatform=ios -Dbrowser=safari -DplatformVersion=8.0 -DdeviceName="iPhone Simulator"
 ```
