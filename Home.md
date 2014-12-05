@@ -1,6 +1,6 @@
 **Bootstrapium** is a template designed to get up and running quickly with Selenium and Appium. By abstracting away the complex setup and configuration, Bootstrapium enables you to write more reliable and maintainable automated tests which you can run against multiple platforms and browsers with ease.
 
-# Getting Started
+## Getting Started
 
 Get started in four easy steps:
 
