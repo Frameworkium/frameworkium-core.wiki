@@ -5,6 +5,7 @@ Tests can be executed by running ``` mvn clean verify ``` followed by any proper
 Property | Description | Values 
 ----|------|------
 ``` browser ```|  The browser on which you wish to run the tests. Defaults to ``` firefox ``` if not specified. | ``` firefox ```, ``` chrome ```, ``` safari ```, ``` ie ```, ``` opera ```, ``` phantoms ```, ``` android ``` 
+``` build ```| The build version or app version to log to Sauce Labs. Not mandatory and is only taken into consideration when running on Sauce Labs. | ``` build-1234 ```
 ``` browserVersion ```| The browser version on which you wish to run the tests. Not mandatory and is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs. | e.g. ``` 8.0 ```
 ``` deviceName ```| The device on which you wish to run the Appium tests. Mandatory when using Appium. | ``` iPhone Simulator ```, ``` iPad Simulator ```, ``` iPhone Retina 4-inch ```, ``` Android Emulator ```, ``` Galaxy S4 ```, etc….
 ``` groups ```| The TestNG test groups which you wish to run. All tests groups will run if not specified. | e.g. ``` checkintest ```
