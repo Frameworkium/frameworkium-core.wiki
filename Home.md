@@ -2,14 +2,15 @@
 
 ## Getting Started
 
-Get started in four easy steps:
+The easiest way to get starting is by using [bootstrapium-vagrant](https://github.com/jvanderwee/bootstrapium-vagrant) to create a VM with Bootstrapium and its dependencies pre-installed.
 
-1. Open a terminal window/command prompt
-2. ``` git clone https://github.com/jvanderwee/bootstrapium.git ```  
-3. ``` cd bootstrapium ```
-4. ``` mvn clean verify ```
+If you do not wish to use Vagrant then clone this project and ensure [PhantomJS](http://phantomjs.org) and [chrome-driver](https://sites.google.com/a/chromium.org/chromedriver/) are on your path.
 
-All dependencies will be downloaded and the example Selenium test will run (assuming you have Firefox installed in the default location!).
+Open the bootstrapium directory in a terminal window/command prompt and run the following to execute the example tests using PhantomJS.
+
+```bash
+mvn clean verify
+```
 
 Want to run your tests on a different browser? No problem, just provide the 'browser' property:
 
@@ -20,10 +21,12 @@ mvn clean verify -Dbrowser=chrome
 Running your mobile web tests using Appium on Sauce Labs is only slightly more involved:
 
 ```bash
-mvn clean verify -DsauceUser={username} -DsauceKey={accessKey} -Dplatform=ios -Dbrowser=safari -DplatformVersion=8.1 -DdeviceName="iPhone Simulator" 
+export SAUCE_USERNAME=<username>
+export SAUCE_ACCESS_KEY=<access_key>
+mvn clean verify -Dplatform=ios -Dbrowser=safari -Dsauce=true 
 ```
 
-A full list of properties can be found on the [Command Line Interface](https://github.com/jvanderwee/bootstrapium/wiki/Command-Line-Interface) page.
+A full list of commands can be found on the [Command Line Interface](https://github.com/jvanderwee/bootstrapium/wiki/Command-Line-Interface) page.
 
 After running your tests, you can generate an [Allure](http://allure.qatools.ru) test report by simply running:
 
