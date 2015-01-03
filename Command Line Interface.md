@@ -5,14 +5,13 @@ Tests can be executed by running ``` mvn clean verify ``` followed by any proper
 Property | Description | Values 
 ----|------|------
 ``` browser ```|  The browser on which you wish to run the tests. Defaults to ``` phantomjs ``` if not specified. | ``` firefox ```, ``` chrome ```, ``` safari ```, ``` ie ```, ``` opera ```, ``` phantomjs ```, ``` android ``` 
-``` build ```| The build version or app version to log to Sauce Labs. Not mandatory and is only taken into consideration when running on Sauce Labs. | ``` build-1234 ```
+``` build ```| The build version or app version to log to Sauce Labs. Not mandatory and is only taken into consideration when running on Sauce Labs. | e.g. ``` build-1234 ```
 ``` browserVersion ```| The browser version on which you wish to run the tests. Not mandatory and is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs. | e.g. ``` 8.0 ```
-``` deviceName ```| The device on which you wish to run the Appium tests. Mandatory when using Appium. | ``` iPhone Simulator ```, ``` iPad Simulator ```, ``` iPhone Retina 4-inch ```, ``` Android Emulator ```, ``` Galaxy S4 ```, etc….
+``` deviceName ```| The device on which you wish to run the Appium tests. Defaults to ``` iPhone Simulator ``` if you have specified iOS as the platform, or ``` Android Emulator ``` if you have specified Android. | ``` iPhone Simulator ```, ``` iPad Simulator ```, ``` iPhone Retina 4-inch ```, ``` Android Emulator ```, ``` Galaxy S4 ```, etc….
 ``` groups ```| The TestNG test groups which you wish to run. All tests groups will run if not specified. | e.g. ``` checkintest ```
 ``` platform ```| The platform on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs and is mandatory when using Appium. | e.g. ``` windows ```, ``` ios ```, ``` android ```
-``` platformVersion ```| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs and is mandatory when using Appium. | e.g. ``` 5.0 ```
-``` sauceUser ```| Your Sauce Labs username. Mandatory if you wish to run on Sauce Labs. | 
-``` sauceKey ```| Your Sauce Labs access key. Mandatory if you wish to run on Sauce Labs. | 
+``` platformVersion ```| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs. Defaults to ``` 8.1 ``` if you have specified iOS as the platform, or ``` 5.0 ``` if you have specified Android.  | e.g. ``` 5.0 ```
+``` sauce ```| Must be set to true if you wish to run on Sauce Labs. Defaults to false. | ``` true ```, ``` false ```
 ``` seleniumGridURL ```| The URL of your Selenium Grid hub. Mandatory if you wish to run your tests on your Selenium Grid. | e.g. ``` http://localhost:4444/wd/hub ```
 ``` threads ```| The number of threads to use. Defaults to 1 if not specified. | e.g. ``` 3 ```
 
@@ -21,7 +20,13 @@ Property | Description | Values
 Running web tests using PhantomJS:
 
 ```bash
-mvn clean verify -Dbrowser=phantomjs
+mvn clean verify
+```
+
+Running web tests using Chrome:
+
+```bash
+mvn clean verify -Dbrowser=chrome
 ```
 
 Running web tests on Firefox 34.0.5 with Selenium Grid:
@@ -29,8 +34,18 @@ Running web tests on Firefox 34.0.5 with Selenium Grid:
 mvn clean verify -Dbrowser=firefox -DbrowserVersion=34.0.5 -DseleniumGridURL=http://localhost:4444/wd/hub
 ```
 
-Running mobile web tests on iOS 8.0:
+Running mobile web tests on Sauce Labs iOS 8.0 iPad Simulator:
 
 ```bash
-mvn clean verify -DsauceUser={username} -DsauceKey={accessKey} -Dplatform=ios -Dbrowser=safari -DplatformVersion=8.0 -DdeviceName="iPhone Simulator"
+export SAUCE_USERNAME=<username>
+export SAUCE_ACCESS_KEY=<access_key>
+mvn clean verify -Dsauce=true -Dplatform=ios -Dbrowser=safari -DplatformVersion=8.0 -DdeviceName="iPad Simulator"
+```
+
+Running mobile app tests on Sauce Labs Android Emulator:
+
+```bash
+export SAUCE_USERNAME=<username>
+export SAUCE_ACCESS_KEY=<access_key>
+mvn clean verify -Dsauce=true -Dplatform=android -DappPath=<path_to_.apk>
 ```
