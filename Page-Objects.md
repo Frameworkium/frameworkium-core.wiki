@@ -9,39 +9,48 @@ For example:
 # Pages - Elements at the top, Operations at the bottom
 
 ## Elements
-`@Name("Username text field")
+`
+@Name("Username text field")
 @Visible
 @FindBy(css="input#inputEmail")
-private WebElement usernameField;`
-  
-`@Name("Password text field")
+private WebElement usernameField;
+`
+`
+@Name("Password text field")
 @Visible
 @FindBy(css="input#inputPassword")
-private WebElement passwordField;`
+private WebElement passwordField;
+`
 
 ## Operations
-`@Step("Enter credentials and return logged in homepage")
+`
+@Step("Enter credentials and return logged in homepage")
 public LoggedInHomepage validLogin(String username, String password)
 {
-login(username, password);
-return PageFactory.newInstance(LoggedInHomepage.class);
-}`
+   login(username, password);
+   return PageFactory.newInstance(LoggedInHomepage.class);
+}
+`
 
-`@Step("Enter credentials and expect to stay on the login screen")
+`
+@Step("Enter credentials and expect to stay on the login screen")
 public LoginPage invalidLogin(String username, String password)
 {
-login(username, password);
-return PageFactory.newInstance(LoginPage.class);
-}`
+   login(username, password);
+   return PageFactory.newInstance(LoginPage.class);
+}
+`
 	
-`@Step("Enter username and password and click login")
+`
+@Step("Enter username and password and click login")
 private void login(String username, String password)
 {
-usernameField.clear();
-usernameField.sendKeys(username);
+   usernameField.clear();
+   usernameField.sendKeys(username);
 
-passwordField.clear();
-passwordField.sendKeys(password);
+   passwordField.clear();
+   passwordField.sendKeys(password);
 
-loginButton.click();
-}`
+   loginButton.click();
+}
+`
