@@ -3,8 +3,9 @@
 Test classes must extend com.frameworkium.tests.internal.BaseTest. This handles the setup and teardown of the WebDriver / AppiumDriver sessions.
 
 For example:
-
-`public class DynamicLoadingWebTest extends BaseTest { ... }`
+```java
+public class DynamicLoadingWebTest extends BaseTest { ... }
+```
 
 # Look - no drivers!
 
