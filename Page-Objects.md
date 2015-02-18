@@ -12,9 +12,9 @@ For example:
 `@Name("Username text field")
 @Visible
 @FindBy(css="input#inputEmail")
-private WebElement usernameField;
+private WebElement usernameField;`
   
-@Name("Password text field")
+`@Name("Password text field")
 @Visible
 @FindBy(css="input#inputPassword")
 private WebElement passwordField;`
@@ -25,16 +25,16 @@ public LoggedInHomepage validLogin(String username, String password)
 {
 login(username, password);
 return PageFactory.newInstance(LoggedInHomepage.class);
-}
+}`
 
-@Step("Enter credentials and expect to stay on the login screen")
+`@Step("Enter credentials and expect to stay on the login screen")
 public LoginPage invalidLogin(String username, String password)
 {
 login(username, password);
 return PageFactory.newInstance(LoginPage.class);
-}
+}`
 	
-@Step("Enter username and password and click login")
+`@Step("Enter username and password and click login")
 private void login(String username, String password)
 {
 usernameField.clear();
