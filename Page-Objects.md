@@ -19,6 +19,11 @@ For example:
 	  @FindBy(css="input#inputPassword")
 	  private WebElement passwordField;
 
+The @Name annotation allows additional reporting and debugging information to be used later.
+The @Visible annotation will tell the PageFactory to wait for the element to be displayed before returning the page.
+The @FindBy annotation is a selenium annotation - see help [here](https://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/support/FindBy.html)
+Finally, elements should be `private`, as they should only be used by this class!
+
 ## Operations
 	@Step("Enter credentials and return logged in homepage")
 	public LoggedInHomepage validLogin(String username, String password)
