@@ -14,10 +14,13 @@ Property | Description | Values
 ``` sauce ```| Must be set to true if you wish to run on Sauce Labs. Defaults to false. | ``` true ```, ``` false ```
 ``` seleniumGridURL ```| The URL of your Selenium Grid hub. Mandatory if you wish to run your tests on your Selenium Grid. | e.g. ``` http://localhost:4444/wd/hub ```
 ``` threads ```| The number of threads to use. Defaults to 1 if not specified. | e.g. ``` 3 ```
+``` jiraURL ```| The base URL of the JIRA instance you want to use | e.g. ``` http://jira:8080 ```
+``` jiraResultVersion ```| The 'Version' to mark the test execution against in JIRA (requires ZAPI) | e.g. ``` App v1.1.2 ```
+``` jqlQuery ```| the JQL query to use to look up the JIRA tests to run (the results of the query will be looked up against the @Issue annotations on tests | e.g. ``` (priority=1 and component=Admin) or issueKey=JIRA-123 ```
 
 ## Examples
 
-Running web tests using PhantomJS:
+Running web tests using Firefox:
 
 ```bash
 mvn clean verify
@@ -48,4 +51,9 @@ Running mobile app tests on Sauce Labs Android Emulator:
 export SAUCE_USERNAME=<username>
 export SAUCE_ACCESS_KEY=<access_key>
 mvn clean verify -Dsauce=true -Dplatform=android -DappPath=<path_to_.apk>
+```
+
+Run regression tests (as marked in JIRA with the label REGRESSION) and log test results against the v1.1.2 version in JIRA
+```bash
+mvn clean verify -Dbrowser=firefox -DjiraURL=http://jira:8080 -DjiraResultVersion=v1.1.2 -DjqlQuery=labels=REGRESSION
 ```
