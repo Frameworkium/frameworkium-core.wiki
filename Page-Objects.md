@@ -3,12 +3,13 @@
 Test classes must extend com.bootstrapium.pages.internal.BasePage. This handles the setup and teardown of the WebDriver / AppiumDriver sessions.
 
 For example:
-
-`public class DynamicLoadingPage extends BasePage { ... }`
-
+```java
+public class DynamicLoadingPage extends BasePage { ... }
+```
 # Pages - Elements at the top, Operations at the bottom
 
 ## Elements
+```java
 	  @Name("Username text field")
 	  @Visible
 	  @FindBy(css="input#inputEmail")
@@ -18,13 +19,14 @@ For example:
 	  @Visible
 	  @FindBy(css="input#inputPassword")
 	  private WebElement passwordField;
-
+```
 - The @Name annotation allows additional reporting and debugging information to be used later.
 - The @Visible annotation will tell the PageFactory to wait for the element to be displayed before returning the page.
 - The @FindBy annotation is a selenium annotation - see help [here](https://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/support/FindBy.html)
 - Finally, elements should be `private`, as they should only be used by this class!
 
 ## Operations
+```java
 	@Step("Enter credentials and return logged in homepage")
 	public LoggedInHomepage validLogin(String username, String password)
 	{
@@ -50,7 +52,7 @@ For example:
 		
 		loginButton.click();
 	}
-
+```
 - The @Step annotation will be interpreted later on to enable rich reporting of the steps being run
 - Methods that perform operations on the page that result in a new page being returned should return a PageFactory.newInstance of the expected page
 - Methods that perform operations on the page, but are only used by other methods on the page (eg 'login') should be marked as `private`, as they're only used by this page!
