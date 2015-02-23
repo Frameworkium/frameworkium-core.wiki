@@ -60,7 +60,7 @@ public class LoginPage extends BasePage<LoginPage> {
 - The @Step annotation will be interpreted later on to enable rich reporting of the steps being run
 - Methods that perform operations on the page, but are only used by other methods on the page (eg 'login') should be marked as `private`, as they're only used by this page!
 
-_** NB All public methods on the page should return a Page Object!**_
+**_** NB All public methods on the page should return a Page Object!**_**
 eg:
  * if clicking something on the page that results in you moving to a new page, then `return PageFactory.newInstance(NextPagePageObject.class);` - eg the validLogin() method above
  * if clicking a button on the page results in you staying on the same page, then `return this;` - eg the invalidLogin() method above
