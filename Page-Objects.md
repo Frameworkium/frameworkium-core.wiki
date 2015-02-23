@@ -2,14 +2,12 @@
 
 Test classes must extend com.bootstrapium.pages.internal.BasePage. This handles the setup and teardown of the WebDriver / AppiumDriver sessions.
 
-For example:
-```java
-public class DynamicLoadingPage extends BasePage { ... }
-```
-# Pages - Elements at the top, Operations at the bottom
 ```java
 public class LoginPage extends BasePage<LoginPage> {
 ```
+
+# Pages - Elements at the top, Operations at the bottom
+
 ## Elements
 ```java
 	  @Name("Username text field")
