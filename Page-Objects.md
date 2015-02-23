@@ -56,3 +56,8 @@ public class DynamicLoadingPage extends BasePage { ... }
 - The @Step annotation will be interpreted later on to enable rich reporting of the steps being run
 - Methods that perform operations on the page that result in a new page being returned should return a PageFactory.newInstance of the expected page
 - Methods that perform operations on the page, but are only used by other methods on the page (eg 'login') should be marked as `private`, as they're only used by this page!
+
+> All public methods on the page must return a Page Object!
+eg:
+ * if clicking a button on the page results in you staying on the page, then `return this;`
+ * if clicking something on the page that results in you moving to a new page, then `return PageFactory.newInstance(NextPagePageObject.class);`
