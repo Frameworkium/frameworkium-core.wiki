@@ -7,7 +7,9 @@ For example:
 public class DynamicLoadingPage extends BasePage { ... }
 ```
 # Pages - Elements at the top, Operations at the bottom
-
+```java
+public class LoginPage extends BasePage<LoginPage> {
+```
 ## Elements
 ```java
 	  @Name("Username text field")
@@ -19,10 +21,14 @@ public class DynamicLoadingPage extends BasePage { ... }
 	  @Visible
 	  @FindBy(css="input#inputPassword")
 	  private WebElement passwordField;
+
+	  @Name("Invalid login warning")
+	  @FindBy(css="div#invalid-login")
+	  private WebElement invalidLoginWarning;
 ```
 - The @Name annotation allows additional reporting and debugging information to be used later.
 - The @Visible annotation will tell the PageFactory to wait for the element to be displayed before returning the page.
-- The @FindBy annotation is a selenium annotation - see help [here](https://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/support/FindBy.html)
+- The @FindBy annotation is a selenium annotation - see help [here](https://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/support/FindBy.html) - that simplifies location of elements
 - Finally, elements should be `private`, as they should only be used by this class!
 
 ## Operations
@@ -38,7 +44,7 @@ public class DynamicLoadingPage extends BasePage { ... }
 	public LoginPage invalidLogin(String username, String password)
 	{
 		login(username, password);
-		return PageFactory.newInstance(LoginPage.class);
+		return this;
 	}
 	
 	@Step("Enter username and password and click login")
@@ -61,3 +67,8 @@ public class DynamicLoadingPage extends BasePage { ... }
 eg:
  * if clicking a button on the page results in you staying on the same page, then `return this;`
  * if clicking something on the page that results in you moving to a new page, then `return PageFactory.newInstance(NextPagePageObject.class);`
+
+
+```java
+}
+```
