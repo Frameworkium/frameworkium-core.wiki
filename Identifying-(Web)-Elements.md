@@ -25,6 +25,6 @@ eg `<div id="link-button"><a href="blah">Link</a></div>`:
 
 `css="div#link-button a"` will be more robust to _click_ than `css="div#link-button"` since it's actually the link that you want
 
-* Element Visibility. Selenium will not find hidden controls on the page. This is on purpose, since it's trying to simulate the activities of a real user. However, if it's the ONLY way, you can use javascript injection to 'unhide' controls. See [this]() example.
+* **Element Visibility** -  Selenium will not find hidden controls on the page. This is on purpose, since it's trying to simulate the activities of a real user. However, if it's the ONLY way, you can use javascript injection to 'unhide' controls. See [this]() example.
 
-* Auto-Generated tags - the naming conventions of buttons will entirely depend on the framework used. Avoid using auto-generated 'id' tags, for example, as these tend to get regenerated when new pages/controls are added
+* **Auto-Generated tags** - the naming conventions of buttons will entirely depend on the framework used. Avoid using auto-generated 'id' tags, for example, as these tend to get regenerated when new pages/controls are added
