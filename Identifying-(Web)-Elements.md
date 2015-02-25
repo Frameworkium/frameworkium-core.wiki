@@ -9,6 +9,8 @@ css selectors. _These are the preferred means of identifying controls_. Css sele
 
 Click [here](http://www.cheetyr.com/css-selectors) for a cheat sheet for css selectors
 
+Firebug for Firefox allows you to identify and test your css selectors before you put them into your pages.
+
 ###@FindBy(linkText = "Click here to view")
 linkText does exactly what it says on the tin - searches for any links on the page that display the text specified. _BEWARE_ - often the same text will be used in multiple places on a page, so use this with caution
 
@@ -16,6 +18,8 @@ linkText does exactly what it says on the tin - searches for any links on the pa
 xpath selectors. Useful for when you need to identify an element based on the text _within_ an element, as you can specify "contains":
 
 eg: `//div[contains(.,'Click here')]` will select the div `<div>Click here</div>`
+
+Xpath test plugins for chrome and firefox are available, which allow you to test your selector before putting it into your page.
 
 ##Tips
 * If you can, try to select the actual element that you want to perform the operation on. 
