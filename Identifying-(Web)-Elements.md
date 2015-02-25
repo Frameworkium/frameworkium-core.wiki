@@ -14,5 +14,6 @@ xpath selectors. Useful for when you need to identify an element based on the te
 
 ##Tips
 * Try to select the actual element that you want to perform the operation on. 
-eg `<div id="link-button"><a href="blah">Link</a></div>`
-  `css="div#link-button a"` will be more robust to _click_ than `css="div#link-button"` since it's actually the link that you want
+eg `<div id="link-button"><a href="blah">Link</a></div>`:
+
+`css="div#link-button a"` will be more robust to _click_ than `css="div#link-button"` since it's actually the link that you want
