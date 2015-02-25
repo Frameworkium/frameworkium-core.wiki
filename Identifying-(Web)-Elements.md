@@ -14,7 +14,7 @@ xpath selectors. Useful for when you need to identify an element based on the te
 eg: `//div[contains(.,'Click here')]` will select the div `<div>Click here</div>`
 
 ##Tips
-* Try to select the actual element that you want to perform the operation on. 
+* If you can, try to select the actual element that you want to perform the operation on. 
 
 eg `<div id="link-button"><a href="blah">Link</a></div>`:
 
