@@ -1,12 +1,18 @@
 As per the examples on the [Page Objects] page, we identify elements on Web pages using the @FindBy annotation, and passing in selector strings.
 
-###@FindBy(linkText = "Click here to view")
-linkText does exactly what it says on the tin - searches for any links on the page that display the text specified
+##Top tips:
+Try & pick selectors that are:
+* least likely to change
+* most likely to be unique
+NB - the naming conventions of buttons will entirely depend on the framework used. Avoid using auto-generated 'id' tags, for example, as these tend to get regenerated when new pages/controls are added
 
 ###@FindBy(css = "input#fromButton")
 css selectors. _These are the preferred means of identifying controls_. Css selectors are generally easier to read than xpath, and (in certain scenarios) far faster. See [here](http://flukeout.github.io) for an interactive game to help you learn the syntax
 
 Click [here](http://www.cheetyr.com/css-selectors) for a cheat sheet for css selectors
+
+###@FindBy(linkText = "Click here to view")
+linkText does exactly what it says on the tin - searches for any links on the page that display the text specified. _BEWARE_ - often the same text will be used in multiple places on a page, so use this with caution
 
 ###@FindBy(xpath = "//div")
 xpath selectors. Useful for when you need to identify an element based on the text _within_ an element, as you can specify "contains":
