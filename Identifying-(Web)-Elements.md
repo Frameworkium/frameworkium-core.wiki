@@ -5,7 +5,7 @@ Try to pick selectors that are:
 * most likely to be unique
 
 ###@FindBy(css = "input#fromButton")
-css selectors. _These are the preferred means of identifying controls_. Css selectors are generally easier to read than xpath, and (in certain scenarios) far faster. See [here](http://flukeout.github.io) for an interactive game to help you learn the syntax
+css selectors. _These are the preferred means of identifying controls_. Css selectors are generally easier to read than xpath, and generally as fast or faster than xpath. See [here](http://flukeout.github.io) for an interactive game to help you learn the syntax
 
 Click [here](http://www.cheetyr.com/css-selectors) for a cheat sheet for css selectors
 
