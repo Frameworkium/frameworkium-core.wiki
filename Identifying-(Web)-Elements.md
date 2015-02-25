@@ -25,3 +25,5 @@ eg: `//div[contains(.,'Click here')]` will select the div `<div>Click here</div>
 eg `<div id="link-button"><a href="blah">Link</a></div>`:
 
 `css="div#link-button a"` will be more robust to _click_ than `css="div#link-button"` since it's actually the link that you want
+
+* Element visibility. Selenium will not find hidden controls on the page. This is on purpose, since it's trying to simulate the activities of a real user. However, if it's the ONLY way, you can use javascript injection to 'unhide' controls. See [this]() example.
