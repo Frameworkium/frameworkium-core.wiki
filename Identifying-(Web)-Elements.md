@@ -10,4 +10,4 @@ Click [here](http://www.cheetyr.com/css-selectors) for a cheat sheet for css sel
 
 ##@FindBy(xpath = "//div")
 xpath selectors. Useful for when you need to identify an element based on the text _within_ an element, as you can specify "contains": eg:
-`//div[contains(.,'Click here')]` - this will select the div `<div>Click here</div>`
+`//div[contains(.,'Click here')]` will select the div `<div>Click here</div>`
