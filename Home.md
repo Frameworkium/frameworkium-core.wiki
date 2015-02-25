@@ -2,7 +2,7 @@
 
 ## Getting Started
 
-Clone this project and ensure [PhantomJS](http://phantomjs.org) and [chrome-driver](https://sites.google.com/a/chromium.org/chromedriver/) are on your path.
+Clone this project and (if you want to run via phantomJS or chrome) ensure [PhantomJS](http://phantomjs.org) and [chrome-driver](https://sites.google.com/a/chromium.org/chromedriver/) are on your path.
 
 Open the frameworkium directory in a terminal window/command prompt and run the following to execute the example tests using Firefox.
 
