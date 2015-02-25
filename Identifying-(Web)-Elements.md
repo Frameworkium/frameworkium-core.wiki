@@ -1,7 +1,6 @@
 As per the examples on the [Page Objects] page, we identify elements on Web pages using the @FindBy annotation, and passing in selector strings.
 
-##Top tips:
-Try & pick selectors that are:
+Try to pick selectors that are:
 * least likely to change
 * most likely to be unique
 
