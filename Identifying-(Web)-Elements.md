@@ -9,11 +9,13 @@ css selectors. _These are the preferred means of identifying controls_. Css sele
 Click [here](http://www.cheetyr.com/css-selectors) for a cheat sheet for css selectors
 
 ###@FindBy(xpath = "//div")
-xpath selectors. Useful for when you need to identify an element based on the text _within_ an element, as you can specify "contains": eg:
-`//div[contains(.,'Click here')]` will select the div `<div>Click here</div>`
+xpath selectors. Useful for when you need to identify an element based on the text _within_ an element, as you can specify "contains":
+
+eg: `//div[contains(.,'Click here')]` will select the div `<div>Click here</div>`
 
 ##Tips
 * Try to select the actual element that you want to perform the operation on. 
+
 eg `<div id="link-button"><a href="blah">Link</a></div>`:
 
 `css="div#link-button a"` will be more robust to _click_ than `css="div#link-button"` since it's actually the link that you want
