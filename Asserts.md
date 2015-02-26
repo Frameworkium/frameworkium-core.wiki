@@ -2,7 +2,7 @@
 
 Google Truth - `assertThat`
 
-Many assert libraries (junit, testng etc) are available, but we recommend using google's [Truth](https://google.github.io/truth/) library - it's nice and flexible, and produces far more verbose assertion errors.
+Many assert libraries (junit, testng etc) are available, but we recommend using google's [Truth](https://google.github.io/truth/) library - it's nice and flexible, produces far more verbose assertion errors, and is already in the frameworkium pom - just `import static com.google.common.truth.Truth.*;` at the top of your test.
 
 Some examples:
 
