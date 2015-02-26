@@ -23,6 +23,7 @@ public Page clickInitiallyHiddenButton()
   moreArrow.click();
   wait.until(ExpectedConditions.visibilityOf(initiallyHiddenButton));
   initiallyHiddenButton.click();
+  return this;
 }
 ```
 
