@@ -26,4 +26,4 @@ public Page clickInitiallyHiddenButton()
 }
 ```
 
-`ExpectedConditions` has lots of methods to help your waits - eg `elementToBeSelected`, `titleContains`, `textToBePresentInElement`, `textToBePresentInElementValue`, etc etc - see [here](https://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/support/ui/ExpectedConditions.html) for the full list
+##`ExpectedConditions`## has lots of methods to help your waits - eg `elementToBeSelected()`, `titleContains()`, `textToBePresentInElement()`, `textToBePresentInElementValue()`, etc etc - see [here](https://selenium.googlecode.com/git/docs/api/java/org/openqa/selenium/support/ui/ExpectedConditions.html) for the full list
