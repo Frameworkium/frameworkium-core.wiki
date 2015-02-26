@@ -45,7 +45,7 @@ public class LoginPage extends BasePage<LoginPage> {
 		return this;
 	}
 	
-	@Step("Enter username and password and click login")
+	@Step("Enter username {0} and password {1} and click login")
 	private void login(String username, String password)
 	{
 		usernameField.clear();
@@ -57,7 +57,7 @@ public class LoginPage extends BasePage<LoginPage> {
 		loginButton.click();
 	}
 ```
-- The @Step annotation will be interpreted later on to enable rich reporting of the steps being run
+- The @Step annotation will be interpreted later on to enable rich reporting of the steps being run - the {0} and {1} in the example above will be replaced in the reports with the variable passed into the method
 - Methods that perform operations on the page, but are only used by other methods on the page (eg 'login') should be marked as `private`, as they're only used by this page!
 
 **NB All public methods on the page should return a Page Object!**
