@@ -16,7 +16,7 @@ However, in some cases, the input control might be hidden on the page, with a pr
 
 ```html
 <div id="input-button">
-  <input class="hidden">
+  <input class="hidden"... ... ... >
 </div>
 ```
 
