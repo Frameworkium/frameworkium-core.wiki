@@ -57,4 +57,4 @@ Running locally, on your machine, with your config etc, a number of solutions ma
 - other OSs - mac dialogs are very different to windows etc
 - on a grid - more dependencies required (eg AutoIt must be present on all your grid nodes)
 
-We want to try & keep our test pack as scalable and multi-platform as possible - javascript executor will work regardless of the browser or OS.
+We want to try & keep our test pack as scalable and multi-platform as possible - javascript executor, although a little hacky, will work regardless of the browser or OS so is the best solution.
