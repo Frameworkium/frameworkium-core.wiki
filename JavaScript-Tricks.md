@@ -1,0 +1,17 @@
+**DO NOT USE ANY OF THESE UNLESS IT'S THE ONLY OPTION LEFT!**
+
+Your tests are supposed to be simulating user actions and user flows, so injecting javascript is not to be used unless some weirdness means that selenium cannot do something that a user can.
+
+### Unhiding hidden controls
+
+**Example**
+
+In order to upload a file to a site, the 'choose files' input control is used. To a user, this will open a file browser on whatever platform they're on. To selenium, clicking this link will open a screen that it then cannot interact with.
+
+In order to get around this, as we've seen in example tests, we can SendKeys(/path/to/file) directly on the input control - eg `chooseFilesInputButton.sendKeys(/path/to/file);`, which bypasses the file browser that selenium cannot handle.
+
+**Problem**
+
+However, in some cases, the input control might be hidden on the page, with a prettified div used on top of it. SendKeys to the div does not have the same effect as SendKeys to the 'input', and because the input control is hidden, selenium cannot interact with it (though you can see it in the html).
+
+**Solution**
