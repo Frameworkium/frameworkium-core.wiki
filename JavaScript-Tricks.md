@@ -48,3 +48,13 @@ public void tryAnUpload(File fileToUpload)
 
 }
 ```
+
+### Why not use AutoIt, Sikuli, or something that interacts with the file browser dialog instead?
+
+Running locally, on your machine, with your config etc, a number of solutions may work perfectly well. However, the main problems come when you want to ramp things up:
+- What about running tests in parallel
+- What about other browsers - does it behave the same?
+- Other OSs - mac dialogs are very different to windows etc
+- On a grid - you're creating dependencies (eg AutoIt must be present on all your grid nodes)
+
+We want to try & keep our test pack as scalable and multi-platform as possible - javascript executor will work regardless of the browser or OS.
