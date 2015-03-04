@@ -26,7 +26,7 @@ Xpath test plugins for chrome and firefox are available, which allow you to test
 
 eg `<div id="link-button"><a href="blah">Link</a></div>`:
 
-`css="div#link-button a"` will be more robust to _click_ than `css="div#link-button"` since it's actually the link that you want
+`css="div#link-button a"` will be more robust to _click_ than `css="div#link-button"` since it's actually the link that you want - eg some browsers will treat the entire div as the link, others may not
 
 * **Element Visibility** -  Selenium will not find hidden controls on the page. This is on purpose, since it's trying to simulate the activities of a real user. However, if it's the ONLY way, you can use javascript injection to 'unhide' controls. See [this]() example.
 
