@@ -1,13 +1,24 @@
 - [Home & Getting started](http://github.com/robertgates55/frameworkium/wiki/home)
+
 - [Get Set up in Eclipse](http://github.com/robertgates55/frameworkium/wiki/Get-Set-up-in-Eclipse)
+
 - [Command Line Interface](http://github.com/robertgates55/frameworkium/wiki/Command-Line-Interface)
 
+
 - [Page Objects](http://github.com/robertgates55/frameworkium/wiki/Page-Objects)
+
 - [Tests](http://github.com/robertgates55/frameworkium/wiki/Tests)
+
 - [Identifying (Web) Elements](http://github.com/robertgates55/frameworkium/wiki/Identifying-(Web)-Elements)
+
 - [Waits](http://github.com/robertgates55/frameworkium/wiki/Waits)
+
 - [Asserts](http://github.com/robertgates55/frameworkium/wiki/Asserts)
 
+
 - [Logging and Reporting](http://github.com/robertgates55/frameworkium/wiki/Logging-and-Reporting)
+
 - [Running via Jenkins](http://github.com/robertgates55/frameworkium/wiki/Running-via-Jenkins)
+
 - [JavaScript Tricks](http://github.com/robertgates55/frameworkium/wiki/JavaScript-Tricks)
+
