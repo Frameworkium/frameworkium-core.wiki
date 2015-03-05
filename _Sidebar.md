@@ -3,6 +3,7 @@
 - [Get Set up in Eclipse](http://github.com/robertgates55/frameworkium/wiki/Get-Set-up-in-Eclipse)
 
 - [Command Line Interface](http://github.com/robertgates55/frameworkium/wiki/Command-Line-Interface)
+
 ---
 
 - [Page Objects](http://github.com/robertgates55/frameworkium/wiki/Page-Objects)
@@ -14,6 +15,7 @@
 - [Waits](http://github.com/robertgates55/frameworkium/wiki/Waits)
 
 - [Asserts](http://github.com/robertgates55/frameworkium/wiki/Asserts)
+
 ---
 
 - [Logging and Reporting](http://github.com/robertgates55/frameworkium/wiki/Logging-and-Reporting)
