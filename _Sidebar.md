@@ -1,1 +1,1 @@
-- [Home & Getting start](http://github.com/robertgates55/frameworkium/wiki/home)
+- [Home & Getting started](http://github.com/robertgates55/frameworkium/wiki/home)
