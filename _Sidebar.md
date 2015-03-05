@@ -24,6 +24,8 @@
 
 - [Running via Jenkins](http://github.com/robertgates55/frameworkium/wiki/Running-via-Jenkins)
 
+- [Native Controls](https://github.com/robertgates55/frameworkium/wiki/Native-Controls)
+
 - [JavaScript Tricks](http://github.com/robertgates55/frameworkium/wiki/JavaScript-Tricks)
 
 ---
