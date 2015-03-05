@@ -1,3 +1,5 @@
+**Only use waits in your page object methods - _never_ in your tests**
+
 You shouldn't need to do many waits - the pagefactory layer and @Visible tags will handle the majority of your waits behind the scenes.
 
 However - there are times when you'll need to wait. For example:
