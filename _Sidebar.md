@@ -4,7 +4,7 @@
 
 - [Page Objects](http://github.com/robertgates55/frameworkium/wiki/Page-Objects)
 - [Tests](http://github.com/robertgates55/frameworkium/wiki/Tests)
-- [Identifying (Web) Elements](http://github.com/robertgates55/frameworkium/wiki/Identifying-Web-Elements)
+- [Identifying (Web) Elements](http://github.com/robertgates55/frameworkium/wiki/Identifying-(Web)-Elements)
 - [Waits](http://github.com/robertgates55/frameworkium/wiki/Waits)
 - [Asserts](http://github.com/robertgates55/frameworkium/wiki/Asserts)
 
