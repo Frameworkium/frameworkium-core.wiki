@@ -1,3 +1,8 @@
+## Alerts/Dialog boxes
+
+coming soon
+
+
 ## Handling file pickers - eg 'Choose Files' button
 
 In order to upload a file to a site, the 'choose files' input control is used. To a user, this will open a file browser on whatever platform they're on. To selenium, clicking this link will open a screen that it then cannot interact with.
