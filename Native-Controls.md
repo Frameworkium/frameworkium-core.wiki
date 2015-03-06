@@ -1,8 +1,21 @@
 # Alerts/Dialog boxes
 
-coming soon
+[This test](https://github.com/robertgates55/frameworkium/blob/master/src/test/java/com/frameworkium/tests/web/TheInternetHerokuWebTest.java#L202) demonstrates the use of the `switchTo().alert()` functionality that selenium uses to interact with javascript alert popups. The page object [here](https://github.com/robertgates55/frameworkium/blob/master/src/test/java/com/frameworkium/pages/web/JavaScriptAlertsPage.java) contains the methods that accept, dismiss, cancel, ok, and enter text to a variety of different native JS popups. These are summarised below:
 
+```java
+//To accept an alert (eg click 'yes' or 'accept' or 'ok'
+driver.switchTo().alert().accept();
 
+//To dismiss or cancel an alert (eg click 'no' or 'dismiss' or 'cancel')
+driver.switchTo().alert().dismiss();
+
+//To enter text on an alert requiring text entry
+driver.switchTo().alert().sendKeys(textToEnter);
+
+//To enter authentication on an alert requiring a username & password
+Credentials credentials = new UsernamePasswordCredentials("username", "password");
+driver.switchTo().alert().authenticationWith(credentials);
+```
 # Handling file pickers - eg 'Choose Files' button
 
 In order to upload a file to a site, the 'choose files' input control is used. To a user, this will open a file browser on whatever platform they're on. To selenium, clicking this link will open a screen that it then cannot interact with.
