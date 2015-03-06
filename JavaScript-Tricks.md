@@ -47,3 +47,8 @@ public void tryAnUpload(File fileToUpload)
 
 }
 ```
+
+### Isn't that a bit hacky?
+Yes, but automation testing is about simulating user's behaviour as best we can. We could use some other tool (eg autoIt, Sikuli, call the upload javascript directly etc) to click the button and enter the file path using a file picker; but the additional flakiness we're likely to introduce by doing so will likely outweigh the benefit.
+
+Ultimately it's about choosing the simplest (& thus least flaky!) approach to get the job done.
