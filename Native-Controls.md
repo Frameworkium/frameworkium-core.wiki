@@ -52,4 +52,4 @@ Running locally, on your machine, with your config etc, a number of solutions ma
 - other OSs - mac dialogs are very different to windows etc
 - on a grid - more dependencies required (eg AutoIt must be present on all your grid nodes)
 
-We want to try & keep our test pack as scalable and multi-platform as possible - javascript executor, although a little hacky, will work regardless of the browser or OS so is the best solution.
+We want to try & keep our test pack as scalable and multi-platform as possible - although we're bypassing the OS's file browser by sending keys directly to the input control here, it's important to remember our main focus is testing _our application_ - not the browser's file picker functionality.
