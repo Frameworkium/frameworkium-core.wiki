@@ -63,8 +63,4 @@ public class LoginPage extends BasePage<LoginPage> {
 **NB All public methods on the page should return a Page Object!**
 eg:
  * if clicking something on the page that results in you moving to a new page, then `return PageFactory.newInstance(NextPagePageObject.class);` - eg the validLogin() method above
- * if clicking a button on the page results in you staying on the same page, then `return this;` - eg the invalidLogin() method above
-
-```java
-}
-```
+ * if clicking a button on the page results in you staying on the same page, then `return this;` - eg the invalidLogin() method above.
