@@ -22,6 +22,20 @@ In order to upload a file to a site, the 'choose files' input control is used. T
 
 In order to get around this, we can SendKeys(/path/to/file) directly on the input control - eg `chooseFilesInputButton.sendKeys("/path/to/file");`, which bypasses the file browser that selenium cannot handle.
 
+```java
+@Visible
+@Name("Choose Files button")
+@FindBy(css = "input#file-upload")
+private WebElement chooseFilesButton;
+
+
+@Step("Upload a file by choosing file and then clicking upload")
+public FileUploadSuccessPage uploadFile(File filename) {	
+  chooseFilesButton.sendKeys(filename.getAbsolutePath());
+  return PageFactory.newInstance(FileUploadSuccessPage.class);
+}
+```
+
 ### Why not use AutoIt, Sikuli, or something that interacts with the file browser dialog instead?
 
 Running locally, on your machine, with your config etc, a number of solutions may work perfectly well. However, the main problems come when you want to ramp things up - what about:
