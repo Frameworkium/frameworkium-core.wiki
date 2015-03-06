@@ -22,16 +22,24 @@ In order to upload a file to a site, the 'choose files' input control is used. T
 
 In order to get around this, we can SendKeys(/path/to/file) directly on the input control - eg `chooseFilesInputButton.sendKeys("/path/to/file");`, which bypasses the file browser that selenium cannot handle.
 
+The example below demonstrates how to perform this on the [HeroKu File Upload](http://the-internet.herokuapp.com/upload) page. The full example page object can be seen [here](https://github.com/robertgates55/frameworkium/blob/master/src/test/java/com/frameworkium/pages/web/FileUploadPage.java) and the test that uses this [here](https://github.com/robertgates55/frameworkium/blob/master/src/test/java/com/frameworkium/tests/web/TheInternetHerokuWebTest.java#L140)
+
 ```java
 @Visible
 @Name("Choose Files button")
 @FindBy(css = "input#file-upload")
 private WebElement chooseFilesButton;
 
+@Visible
+@Name("Upload button")
+@FindBy(css = "input#file-submit")
+private WebElement uploadButton;
+
 
 @Step("Upload a file by choosing file and then clicking upload")
 public FileUploadSuccessPage uploadFile(File filename) {	
   chooseFilesButton.sendKeys(filename.getAbsolutePath());
+  uploadButton.click();
   return PageFactory.newInstance(FileUploadSuccessPage.class);
 }
 ```
