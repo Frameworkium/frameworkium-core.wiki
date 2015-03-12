@@ -1,6 +1,6 @@
 # Extend Base Page
 
-Test classes must extend com.bootstrapium.pages.internal.BasePage. This handles the setup and teardown of the WebDriver / AppiumDriver sessions.
+Test classes must extend com.frameworkium.pages.internal.BasePage. This handles the setup and teardown of the WebDriver / AppiumDriver sessions.
 
 ```java
 public class LoginPage extends BasePage<LoginPage> {
