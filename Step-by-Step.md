@@ -42,7 +42,9 @@ You can either:
 ## Other Browsers
 
 * Chrome - [install Chrome Driver](https://sites.google.com/a/chromium.org/chromedriver/)
-* IE - [install IE Driver](https://code.google.com/p/selenium/wiki/InternetExplorerDriver)
+* IE
+ * [install IE Driver](https://code.google.com/p/selenium/wiki/InternetExplorerDriver)
+ * Run: `mvn clean verify -Dbrowser=ie -Dwebdriver.ie.driver=path/to/IEDriverServer.exe`
 
 ### PhantomJS
 
