@@ -26,27 +26,34 @@ You can either:
 * Enable **Save Actions** in `Window -> Preferences -> Java -> Editor -> Save Actions`
 * Install TestNG `Help -> Eclipse Marketplace`. Search for TestNG and install
 
-### Import and Sanity Check
+### Import Project
 1. Import Frameworkium into Eclipse: `File -> Import` then select **Existing Maven Projects** and find your local frameworkium
  * Wait for maven to download the project dependencies
-2. Create a new package for your _Test Scripts_ and _Page Objects_ e.g. com.mycompany.myproject
-3. Expand the project to the 'tests' level
-4. Right click the `com/frameworkium/tests/web/TheInternetHerokuWebTest.java` file and choose `Run As -> TestNG Test`
+
+### Sanity Check
+1. Expand the project to the 'tests' level
+2. Right click the `com/frameworkium/tests/web/TheInternetHerokuWebTest.java` file and choose `Run As -> TestNG Test`
  * The sample "The Internet" tests should now run
 
 ### Your Tests
 
 1. Start by looking at the existing example tests and pages e.g. `TheInternetHerokuWebTest` and `WelcomePage` in the `com.frameworkium.pages.web` package
-2. Create your own package e.g. `com.mycompany.myproject.tests` and `com.mycompany.myproject.pages`
+2. Create your own package for your test scripts and page objects e.g. `com.mycompany.myproject.tests` and `com.mycompany.myproject.pages`
 
 ## Other Browsers
 
-* Chrome - [install Chrome Driver](https://sites.google.com/a/chromium.org/chromedriver/)
+* Chrome
+ 1. [Download Chrome Driver](https://sites.google.com/a/chromium.org/chromedriver/)
+ 2. Place the _chromedriver.exe_ on your PATH
+ 3. Run `mvn clean verify -Dbrowser=chrome`
 * IE
- * [install IE Driver](https://code.google.com/p/selenium/wiki/InternetExplorerDriver)
- * Run: `mvn clean verify -Dbrowser=ie -Dwebdriver.ie.driver=path/to/IEDriverServer.exe`
-
-### PhantomJS
+ 1. [Download IE Driver](https://code.google.com/p/selenium/wiki/InternetExplorerDriver)
+ 2. Place the _IEDriverServer.exe_ on your PATH
+ 3. Run: `mvn clean verify -Dbrowser=ie`
+* PhantomJS
+ 1. [Download PhantomJS](http://phantomjs.org/)
+ 2. Start PhantomJS in Remote WebDriver mode: `phantomjs --webdriver=9876`
+ 3. Run `mvn clean verify -Dbrowser=phantomjs -DgridURL=http://localhost:9876/wd/hub`
 
 ## The Grid
 
