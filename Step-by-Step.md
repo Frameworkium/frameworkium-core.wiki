@@ -9,6 +9,7 @@ You can either:
 
 * [Firefox](https://www.mozilla.org/en-GB/firefox/new/)
 * [Java (JDK 7 or 8)](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+ * Set your JAVA_HOME environment variable to be the location of your JDK e.g. `C:\Program Files\Java\jdk1.8.0_40`
 * [git](http://git-scm.com/downloads)
 * [eclipse](https://www.eclipse.org/downloads/)
 * [maven 3](http://maven.apache.org/download.cgi)
@@ -16,8 +17,8 @@ You can either:
  * then add `C:\maven-3.2.5\bin` to your `PATH`
 
 ## Frameworkium
-* Clone the latest `git clone https://github.com/robertgates55/frameworkium`
-* Create a branch for your work `git checkout -b my_branch_name`
+1. Clone the latest `git clone https://github.com/robertgates55/frameworkium`
+2. Create a branch for your work `git checkout -b my_branch_name`
  * Tip: Understand [how to use git](http://git-scm.com/book/en/v2)
 
 ### Eclipse Configuration
@@ -25,20 +26,23 @@ You can either:
 * Enable **Save Actions** in `Window -> Preferences -> Java -> Editor -> Save Actions`
 * Install TestNG `Help -> Eclipse Marketplace`. Search for TestNG and install
 
-### Import
-* Import Frameworkium into Eclipse: `File -> Import` then select **Existing Maven Projects** and find your local frameworkium - wait for maven to download the project dependencies
-* Create a new package for your _Test Scripts_ and _Page Objects_ e.g. com.mycompany.myproject
+### Import and Sanity Check
+1. Import Frameworkium into Eclipse: `File -> Import` then select **Existing Maven Projects** and find your local frameworkium
+ * Wait for maven to download the project dependencies
+2. Create a new package for your _Test Scripts_ and _Page Objects_ e.g. com.mycompany.myproject
+3. Expand the project to the 'tests' level
+4. Right click the `com/frameworkium/tests/web/TheInternetHerokuWebTest.java` file and choose `Run As -> TestNG Test`
+ * The sample "The Internet" tests should now run
 
 ### Your Tests
 
-* Start by looking at the existing example tests and pages e.g. `com.frameworkium.tests.web.TheInternetHerokuWebTest` and `com.frameworkium.pages.web.WelcomePage`
-* Create your own package e.g. `com.mycompany.myproject.tests` and `com.mycompany.myproject.pages`
+1. Start by looking at the existing example tests and pages e.g. `TheInternetHerokuWebTest` and `WelcomePage` in the `com.frameworkium.pages.web` package
+2. Create your own package e.g. `com.mycompany.myproject.tests` and `com.mycompany.myproject.pages`
 
 ## Other Browsers
 
-### Chrome
-
-### IE
+* Chrome - [install Chrome Driver](https://sites.google.com/a/chromium.org/chromedriver/)
+* IE - [install IE Driver](https://code.google.com/p/selenium/wiki/InternetExplorerDriver)
 
 ### PhantomJS
 
