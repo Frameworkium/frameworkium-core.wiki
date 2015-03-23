@@ -12,6 +12,7 @@ Property | Description | Values
 ``` platform ```| The platform on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs and is mandatory when using Appium. | e.g. ``` windows ```, ``` ios ```, ``` android ```
 ``` platformVersion ```| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs. Defaults to ``` 8.1 ``` if you have specified iOS as the platform, or ``` 5.0 ``` if you have specified Android.  | e.g. ``` 5.0 ```
 ``` sauce ```| Must be set to true if you wish to run on Sauce Labs. Defaults to false. | ``` true ```, ``` false ```
+``` test ``` | The test class, or list of test classes (separated by commas), to run. Can include wildcards. | ``` TflLoginWebTests,Heroku* ```
 ``` gridURL ```| The URL of your Selenium Grid hub. Mandatory if you wish to run your tests on your Selenium Grid. | e.g. ``` http://localhost:4444/wd/hub ```
 ``` threads ```| The number of threads to use. Defaults to 1 if not specified. | e.g. ``` 3 ```
 ``` jiraURL ```| The base URL of the JIRA instance you want to use | e.g. ``` http://jira:8080 ```
