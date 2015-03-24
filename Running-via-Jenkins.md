@@ -13,6 +13,6 @@
 
 # Parameters
 
-- Set up build parameters for each (or the ones you'll need) of the command line variables we can pass in
+- Set up build parameters for each (or the ones you'll need) of the [command line variables](http://github.com/robertgates55/frameworkium/wiki/Command-Line-Interface) we can pass in
 - eg a variable called `BROWSER` which has a dropdown list of firefox, chrome, safari, etc
 - Pass these parameters into the relevant section of the maven build job - eg `mvn test -Dbrowser=$BROWSER`
