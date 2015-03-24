@@ -2,6 +2,8 @@
 
 - [Home & Getting started](http://github.com/robertgates55/frameworkium/wiki/home)
 
+- [Step by Step Setup](https://github.com/robertgates55/frameworkium/wiki/Step-by-Step)
+
 - [Get Set up in Eclipse](http://github.com/robertgates55/frameworkium/wiki/Get-Set-up-in-Eclipse)
 
 - [Command Line Interface](http://github.com/robertgates55/frameworkium/wiki/Command-Line-Interface)
