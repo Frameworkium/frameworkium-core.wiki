@@ -7,5 +7,12 @@
 - You can set default parameters so you don't mistype things
 - It saves results from previous executions, including [Allure](http://allure.qatools.ru/) reports
 
-# What does it look like?
+# What you need
 
+- [Allure Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Allure+Plugin)
+
+# Parameters
+
+- Set up build parameters for each (or the ones you'll need) of the command line variables we can pass in
+- eg a variable called `BROWSER` which has a dropdown list of firefox, chrome, safari, etc
+- Pass these parameters into the relevant section of the maven build job - eg `mvn test -Dbrowser=$BROWSER`
