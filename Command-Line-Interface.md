@@ -1,23 +1,23 @@
-Tests can be executed by running ``` mvn clean verify ``` followed by any properties you wish to specify.
+Tests can be executed by running `mvn clean verify` followed by any properties you wish to specify.
 
 ## Properties
 
 Property | Description | Values 
 ----|------|------
-``` browser ```|  The browser on which you wish to run the tests. Defaults to ``` phantomjs ``` if not specified. | ``` firefox ```, ``` chrome ```, ``` safari ```, ``` ie ```, ``` opera ```, ``` phantomjs ```, ``` android ``` 
-``` build ```| The build version or app version to log to Sauce Labs. Not mandatory and is only taken into consideration when running on Sauce Labs. | e.g. ``` build-1234 ```
-``` browserVersion ```| The browser version on which you wish to run the tests. Not mandatory and is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs. | e.g. ``` 8.0 ```
-``` deviceName ```| The device on which you wish to run the Appium tests. Defaults to ``` iPhone Simulator ``` if you have specified iOS as the platform, or ``` Android Emulator ``` if you have specified Android. | ``` iPhone Simulator ```, ``` iPad Simulator ```, ``` iPhone Retina 4-inch ```, ``` Android Emulator ```, ``` Galaxy S4 ```, etc….
-``` groups ```| The TestNG test groups which you wish to run. All tests groups will run if not specified. | e.g. ``` checkintest ```
-``` platform ```| The platform on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs and is mandatory when using Appium. | e.g. ``` windows ```, ``` ios ```, ``` android ```
-``` platformVersion ```| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs. Defaults to ``` 8.1 ``` if you have specified iOS as the platform, or ``` 5.0 ``` if you have specified Android.  | e.g. ``` 5.0 ```
-``` sauce ```| Must be set to true if you wish to run on Sauce Labs. Defaults to false. | ``` true ```, ``` false ```
-``` test ``` | The test class, or list of test classes (separated by commas), to run. Can include wildcards. | ``` TflLoginWebTests,Heroku* ```
-``` gridURL ```| The URL of your Selenium Grid hub. Mandatory if you wish to run your tests on your Selenium Grid. | e.g. ``` http://localhost:4444/wd/hub ```
-``` threads ```| The number of threads to use. Defaults to 1 if not specified. | e.g. ``` 3 ```
-``` jiraURL ```| The base URL of the JIRA instance you want to use | e.g. ``` http://jira:8080 ```
-``` jiraResultVersion ```| The 'Version' to mark the test execution against in JIRA (requires ZAPI) | e.g. ``` App v1.1.2 ```
-``` jqlQuery ```| the JQL query to use to look up the JIRA tests to run (the results of the query will be looked up against the @Issue annotations on tests | e.g. ``` (priority=1 and component=Admin) or issueKey=JIRA-123 ```
+` browser `|  The browser on which you wish to run the tests. Defaults to `firefox` if not specified. | ` firefox `, ` chrome `, ` safari `, ` ie `, ` opera `, ` phantomjs `, ` android ` 
+` build `| The build version or app version to log to Sauce Labs. Not mandatory and is only taken into consideration when running on Sauce Labs. | e.g. ` build-1234 `
+` browserVersion `| The browser version on which you wish to run the tests. Not mandatory and is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs. | e.g. ` 8.0 `
+` deviceName `| The device on which you wish to run the Appium tests. Defaults to ` iPhone Simulator ` if you have specified iOS as the platform, or ` Android Emulator ` if you have specified Android. | ` iPhone Simulator `, ` iPad Simulator `, ` iPhone Retina 4-inch `, ` Android Emulator `, ` Galaxy S4 `, etc….
+` groups `| The TestNG test groups which you wish to run. All tests groups will run if not specified. | e.g. ` checkintest `
+` platform `| The platform on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs and is mandatory when using Appium. | e.g. ` windows `, ` ios `, ` android `
+` platformVersion `| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs. Defaults to ` 8.1 ` if you have specified iOS as the platform, or ` 5.0 ` if you have specified Android.  | e.g. ` 5.0 `
+` sauce `| Must be set to true if you wish to run on Sauce Labs. Defaults to false. | ` true `, ` false `
+` test ` | The test class, or list of test classes (separated by commas), to run. Can include wildcards. | ` TflLoginWebTests,Heroku* `
+` gridURL `| The URL of your Selenium Grid hub. Mandatory if you wish to run your tests on your Selenium Grid. | e.g. ` http://localhost:4444/wd/hub `
+` threads `| The number of threads to use. Defaults to 1 if not specified. | e.g. ` 3 `
+` jiraURL `| The base URL of the JIRA instance you want to use | e.g. ` http://jira:8080 `
+` jiraResultVersion `| The 'Version' to mark the test execution against in JIRA (requires ZAPI) | e.g. ` App v1.1.2 `
+` jqlQuery `| the JQL query to use to look up the JIRA tests to run (the results of the query will be looked up against the @Issue annotations on tests | e.g. ` (priority=1 and component=Admin) or issueKey=JIRA-123 `
 
 ## Examples
 
