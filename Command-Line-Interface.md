@@ -17,6 +17,7 @@ Property | Description | Values
 ` threads `| The number of threads to use. Defaults to 1 if not specified. | e.g. ` 3 `
 ` jiraURL `| The base URL of the JIRA instance you want to use | e.g. ` http://jira:8080 `
 ` jiraResultVersion `| The 'Version' to mark the test execution against in JIRA (requires ZAPI) | e.g. ` App v1.1.2 `
+` jiraCycleRegEx `| If the Zephyr test cycle name contains this string test results will be logged against the matching cycles. If not specified, no further filtering of cycles will happen. | e.g. `firefox` or `my-special-cycle`
 ` jqlQuery `| the JQL query to use to look up the JIRA tests to run (the results of the query will be looked up against the @Issue annotations on tests | e.g. ` (priority=1 and component=Admin) or issueKey=JIRA-123 `
 
 ## Examples
