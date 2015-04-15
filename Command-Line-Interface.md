@@ -40,6 +40,15 @@ Running web tests on Firefox 34.0.5 with Selenium Grid:
 mvn clean verify -Dbrowser=firefox -DbrowserVersion=34.0.5 -DseleniumGridURL=http://localhost:4444/wd/hub
 ```
 
+Running mobile web tests on BrowserStack Win XP Firefox 33:
+
+```bash
+export BROWSER_STACK_USERNAME=<username>
+export BROWSER_STACK_ACCESS_KEY=<access_key>
+mvn clean verify -DbrowserStack=true -Dbrowser=firefox -Dbrowser=33 -Dplatform=Windows -DplatformVersion=XP
+```
+NB - platform and platformVersion (os & os_version in BrowserStack config) are not required or supported when running on mobile devices
+
 Running mobile web tests on Sauce Labs iOS 8.0 iPad Simulator:
 
 ```bash
@@ -48,13 +57,14 @@ export SAUCE_ACCESS_KEY=<access_key>
 mvn clean verify -Dsauce=true -Dplatform=ios -Dbrowser=safari -DplatformVersion=8.0 -Ddevice="iPad Simulator"
 ```
 
-Running mobile web tests on BrowserStack iOS 7.0 iPad Air (real device):
+Running mobile web tests on BrowserStack iOS iPad Air (real device):
 
 ```bash
 export BROWSER_STACK_USERNAME=<username>
 export BROWSER_STACK_ACCESS_KEY=<access_key>
-mvn clean verify -DbrowserStack=true -Dplatform=ios -Dbrowser=ios -DplatformVersion=7.0 -Ddevice="iPad Air"
+mvn clean verify -DbrowserStack=true -Dbrowser=ios -Ddevice="iPad Air"
 ```
+NB - platform and platformVersion (os & os_version in BrowserStack config) are not required or supported when running on mobile devices
 
 
 Running mobile app tests on Sauce Labs Android Emulator:
