@@ -5,12 +5,13 @@ Tests can be executed by running `mvn clean verify` followed by any properties y
 Property | Description | Values 
 ----|------|------
 ` browser `|  The browser on which you wish to run the tests. Defaults to `firefox` if not specified. | ` firefox `, ` chrome `, ` safari `, ` ie `, ` opera `, ` phantomjs `, ` android ` 
-` build `| The build version or app version to log to Sauce Labs. Not mandatory and is only taken into consideration when running on Sauce Labs. | e.g. ` build-1234 `
-` browserVersion `| The browser version on which you wish to run the tests. Not mandatory and is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs. | e.g. ` 8.0 `
-` deviceName `| The device on which you wish to run the Appium tests. Defaults to ` iPhone Simulator ` if you have specified iOS as the platform, or ` Android Emulator ` if you have specified Android. | ` iPhone Simulator `, ` iPad Simulator `, ` iPhone Retina 4-inch `, ` Android Emulator `, ` Galaxy S4 `, etc….
+` build `| The build version or app version to log to Sauce Labs, BrowserStack, or Capture. Not mandatory. | e.g. ` build-1234 `
+` browserStack `| Must be set to true if you wish to run on BrowserStack. Defaults to false. | ` true `, ` false `
+` browserVersion `| The browser version on which you wish to run the tests. Not mandatory and is only taken into consideration when running remotely e.g. on Selenium Grid, Sauce Labs or BrowserStack | e.g. ` 8.0 `
+` device `| The device on which you wish to run remote tests. If not using SauceLabs or BrowserStack, can be specified with the `-Dbrowser=chrome` parameter to instigate a Chrome browser emulator of the specified device. | ` iPhone Simulator `, ` iPad Simulator `, ` iPhone Retina 4-inch `, ` Android Emulator `, ` Galaxy S4 `, etc….
 ` groups `| The TestNG test groups which you wish to run. All tests groups will run if not specified. | e.g. ` checkintest `
-` platform `| The platform on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs and is mandatory when using Appium. | e.g. ` windows `, ` ios `, ` android `
-` platformVersion `| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely e.g. on Selenium Grid or Sauce Labs. Defaults to ` 8.1 ` if you have specified iOS as the platform, or ` 5.0 ` if you have specified Android.  | e.g. ` 5.0 `
+` platform `| The platform on which you wish to run the tests. Is only taken into consideration when running remotely. To be specified instead of 'os' when running with BrowserStack. | e.g. ` windows `, ` ios `, ` android `
+` platformVersion `| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely. To be specified instead of 'os_version' when running with BrowserStack. | e.g. ` 5.0 `
 ` sauce `| Must be set to true if you wish to run on Sauce Labs. Defaults to false. | ` true `, ` false `
 ` test ` | The test class, or list of test classes (separated by commas), to run. Can include wildcards. | ` TflLoginWebTests,Heroku* `
 ` gridURL `| The URL of your Selenium Grid hub. Mandatory if you wish to run your tests on your Selenium Grid. | e.g. ` http://localhost:4444/wd/hub `
@@ -44,8 +45,17 @@ Running mobile web tests on Sauce Labs iOS 8.0 iPad Simulator:
 ```bash
 export SAUCE_USERNAME=<username>
 export SAUCE_ACCESS_KEY=<access_key>
-mvn clean verify -Dsauce=true -Dplatform=ios -Dbrowser=safari -DplatformVersion=8.0 -DdeviceName="iPad Simulator"
+mvn clean verify -Dsauce=true -Dplatform=ios -Dbrowser=safari -DplatformVersion=8.0 -Ddevice="iPad Simulator"
 ```
+
+Running mobile web tests on BrowserStack iOS 7.0 iPad Air (real device):
+
+```bash
+export BROWSER_STACK_USERNAME=<username>
+export BROWSER_STACK_ACCESS_KEY=<access_key>
+mvn clean verify -DbrowserStack=true -Dplatform=ios -Dbrowser=ios -DplatformVersion=7.0 -Ddevice="iPad Air"
+```
+
 
 Running mobile app tests on Sauce Labs Android Emulator:
 
@@ -58,4 +68,9 @@ mvn clean verify -Dsauce=true -Dplatform=android -DappPath=<path_to_.apk>
 Run regression tests (as marked in JIRA with the label REGRESSION) and log test results against the v1.1.2 version in JIRA
 ```bash
 mvn clean verify -Dbrowser=firefox -DjiraURL=http://jira:8080 -DjiraResultVersion=v1.1.2 -DjqlQuery=labels=REGRESSION
+```
+
+Running mobile web tests on Chrome, using their device emulation:
+```bash
+mvn clean verify -Dbrowser=chrome -Ddevice="Apple iPad 3 / 4"
 ```
