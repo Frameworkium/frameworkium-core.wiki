@@ -45,7 +45,7 @@ Running mobile web tests on BrowserStack Win XP Firefox 33:
 ```bash
 export BROWSER_STACK_USERNAME=<username>
 export BROWSER_STACK_ACCESS_KEY=<access_key>
-mvn clean verify -DbrowserStack=true -Dbrowser=firefox -Dbrowser=33 -Dplatform=Windows -DplatformVersion=XP
+mvn clean verify -DbrowserStack=true -Dbrowser=firefox -DbrowserVersion=33 -Dplatform=Windows -DplatformVersion=XP
 ```
 
 Running mobile web tests on Sauce Labs iOS 8.0 iPad Simulator:
