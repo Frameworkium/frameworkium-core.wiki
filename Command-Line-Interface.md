@@ -40,6 +40,11 @@ Running web tests on Firefox 34.0.5 with Selenium Grid:
 mvn clean verify -Dbrowser=firefox -DbrowserVersion=34.0.5 -DseleniumGridURL=http://localhost:4444/wd/hub
 ```
 
+Running mobile web tests on Chrome, using their device emulation:
+```bash
+mvn clean verify -Dbrowser=chrome -Ddevice="Apple iPad 3 / 4"
+```
+
 Running mobile web tests on BrowserStack Win XP Firefox 33:
 
 ```bash
@@ -79,10 +84,6 @@ Run regression tests (as marked in JIRA with the label REGRESSION) and log test 
 mvn clean verify -Dbrowser=firefox -DjiraURL=http://jira:8080 -DjiraResultVersion=v1.1.2 -DjqlQuery=labels=REGRESSION
 ```
 
-Running mobile web tests on Chrome, using their device emulation:
-```bash
-mvn clean verify -Dbrowser=chrome -Ddevice="Apple iPad 3 / 4"
-```
 
 
 
