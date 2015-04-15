@@ -87,6 +87,6 @@ mvn clean verify -Dbrowser=chrome -Ddevice="Apple iPad 3 / 4"
 
 
 For full lists of platforms/browsers supported see:
-BrowserStack[https://www.browserstack.com/list-of-browsers-and-platforms?product=automate]
+[BrowserStack](https://www.browserstack.com/list-of-browsers-and-platforms?product=automate)
 and
 SauceLabs[https://saucelabs.com/platforms/]
