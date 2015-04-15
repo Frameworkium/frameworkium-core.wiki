@@ -47,7 +47,6 @@ export BROWSER_STACK_USERNAME=<username>
 export BROWSER_STACK_ACCESS_KEY=<access_key>
 mvn clean verify -DbrowserStack=true -Dbrowser=firefox -Dbrowser=33 -Dplatform=Windows -DplatformVersion=XP
 ```
-NB - platform and platformVersion (os & os_version in BrowserStack config) are not required or supported when running on mobile devices
 
 Running mobile web tests on Sauce Labs iOS 8.0 iPad Simulator:
 
@@ -84,3 +83,10 @@ Running mobile web tests on Chrome, using their device emulation:
 ```bash
 mvn clean verify -Dbrowser=chrome -Ddevice="Apple iPad 3 / 4"
 ```
+
+
+
+For full lists of platforms/browsers supported see:
+BrowserStack[https://www.browserstack.com/list-of-browsers-and-platforms?product=automate]
+and
+SauceLabs[https://saucelabs.com/platforms/]
