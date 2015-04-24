@@ -38,9 +38,9 @@ public void tryAnUpload(File fileToUpload)
   String locator = "document.querySelector('div#upload-button input')";
 
   //Use Javascript executor to make the input button visible
-  ((JavascriptExecutor) driver).executeScript(locator + ".style.width = '200px'");
-  ((JavascriptExecutor) driver).executeScript(locator + ".style.height = '10px'");
-  ((JavascriptExecutor) driver).executeScript(locator + ".style.opacity = '100'");
+  this.executeJS(locator + ".style.width = '200px'");
+  this.executeJS(locator + ".style.height = '10px'");
+  this.executeJS(locator + ".style.opacity = '100'");
 
   //Send the file path directly to the input button via sendKeys - this performs the upload
   uploadInput.sendKeys(fileToUpload.getAbsolutePath());
