@@ -22,6 +22,8 @@
 
 ---
 
+- [Selenium Grid](http://github.com/robertgates55/frameworkium/wiki/Selenium-Grid)
+
 - [Logging and Reporting](http://github.com/robertgates55/frameworkium/wiki/Logging-and-Reporting)
 
 - [Running via Jenkins](http://github.com/robertgates55/frameworkium/wiki/Running-via-Jenkins)
