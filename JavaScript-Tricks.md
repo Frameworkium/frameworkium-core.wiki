@@ -35,12 +35,12 @@ private WebElement uploadInput;
 public void tryAnUpload(File fileToUpload)
 {
   //Css Locator for the hidden input button
-  String locator = "document.querySelector('div#upload-button input')";
+  String cssSelector = "div#upload-button input";
 
   //Use Javascript executor to make the input button visible
-  this.executeJS(locator + ".style.width = '200px'");
-  this.executeJS(locator + ".style.height = '10px'");
-  this.executeJS(locator + ".style.opacity = '100'");
+  this.executeJS("document.querySelector('" + cssSelector + "').style.width = '200px'");
+  this.executeJS("document.querySelector('" + cssSelector + "').style.height = '10px'");
+  this.executeJS("document.querySelector('" + cssSelector + "').style.opacity = '100'");
 
   //Send the file path directly to the input button via sendKeys - this performs the upload
   uploadInput.sendKeys(fileToUpload.getAbsolutePath());
