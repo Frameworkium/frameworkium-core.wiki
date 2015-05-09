@@ -1,27 +1,38 @@
 Tests can be executed by running `mvn clean verify` followed by any properties you wish to specify.
 
-## Properties
+## General
 
 Property | Description | Values 
 ----|------|------
 ` browser `|  The browser on which you wish to run the tests. Defaults to `firefox` if not specified. | ` firefox `, ` chrome `, ` safari `, ` ie `, ` opera `, ` phantomjs `, ` android ` 
-` build `| The build version or app version to log to Sauce Labs, BrowserStack, or Capture. Not mandatory. | e.g. ` build-1234 `
-` browserStack `| Must be set to true if you wish to run on BrowserStack. Defaults to false. | ` true `, ` false `
 ` browserVersion `| The browser version on which you wish to run the tests. Not mandatory and is only taken into consideration when running remotely e.g. on Selenium Grid, Sauce Labs or BrowserStack | e.g. ` 8.0 `
-` device `| The device on which you wish to run remote tests. If not using SauceLabs or BrowserStack, can be specified with the `-Dbrowser=chrome` parameter to instigate a Chrome browser emulator of the specified device. | ` iPhone Simulator `, ` iPad Simulator `, ` iPhone Retina 4-inch `, ` Android Emulator `, ` Galaxy S4 `, etc….
 ` groups `| The TestNG test groups which you wish to run. All tests groups will run if not specified. | e.g. ` checkintest `
-` platform `| The platform on which you wish to run the tests. Is only taken into consideration when running remotely. To be specified instead of 'os' when running with BrowserStack. | e.g. ` windows `, ` ios `, ` android `
-` platformVersion `| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely. To be specified instead of 'os_version' when running with BrowserStack. | e.g. ` 5.0 `
-` sauce `| Must be set to true if you wish to run on Sauce Labs. Defaults to false. | ` true `, ` false `
 ` test ` | The test class, or list of test classes (separated by commas), to run. Can include wildcards. | ` TflLoginWebTests,Heroku* `
 ` gridURL `| The URL of your Selenium Grid hub. Mandatory if you wish to run your tests on your Selenium Grid. | e.g. ` http://localhost:4444/wd/hub `
 ` threads `| The number of threads to use. Defaults to 1 if not specified. | e.g. ` 3 `
+` build `| The build version or app version to log to Sauce Labs, BrowserStack, or Capture. Not mandatory. | e.g. ` build-1234 `
+
+## Remote Grids/Different devices & platforms
+
+Property | Description | Values 
+----|------|------
+` browserStack `| Must be set to true if you wish to run on BrowserStack. Defaults to false. | ` true `, ` false `
+` sauce `| Must be set to true if you wish to run on Sauce Labs. Defaults to false. | ` true `, ` false `
+` platform `| The platform on which you wish to run the tests. Is only taken into consideration when running remotely. To be specified instead of 'os' when running with BrowserStack. | e.g. ` windows `, ` ios `, ` android `
+` platformVersion `| The platform version on which you wish to run the tests. Is only taken into consideration when running remotely. To be specified instead of 'os_version' when running with BrowserStack. | e.g. ` 5.0 `
+` device `| The device on which you wish to run remote tests. If not using SauceLabs or BrowserStack, can be specified with the `-Dbrowser=chrome` parameter to instigate a Chrome browser emulator of the specified device. | ` iPhone Simulator `, ` iPad Simulator `, ` iPhone Retina 4-inch `, ` Android Emulator `, ` Galaxy S4 `, etc….
+
+## Jira/Zephyr/Test Result Logging Integrations:
+
+Property | Description | Values 
+----|------|------
 ` jiraURL `| The base URL of the JIRA instance you want to use | e.g. ` http://jira:8080 `
+` jqlQuery `| the JQL query to use to look up the JIRA tests to run (the results of the query will be looked up against the @Issue annotations on tests | e.g. ` (priority=1 and component=Admin) or issueKey=JIRA-123 `
 ` jiraResultFieldName `| The jira field name to attempt to log results to for the specified @Issue. The values to change the field to are specified in the jira config file. Useful if you're using a jira field to mark the test result | e.g. `Test Result`
 ` jiraResultTransition `| If specified, will attempt to transition the @Issue specified through the transitions specified in the jira config. Useful if using a customised jira workflow for managing test results, for example | e.g. `true`
 ` zapiResultVersion `| The 'Version' to mark the test execution against in Zephyr for JIRA (requires ZAPI) | e.g. ` App v1.1.2 `
 ` zapiCycleRegEx `| If the Zephyr test cycle name contains this string test results will be logged against the matching cycles. If not specified, no further filtering of cycles will happen. | e.g. `firefox` or `my-special-cycle`
-` jqlQuery `| the JQL query to use to look up the JIRA tests to run (the results of the query will be looked up against the @Issue annotations on tests | e.g. ` (priority=1 and component=Admin) or issueKey=JIRA-123 `
+
 
 ## Examples
 
