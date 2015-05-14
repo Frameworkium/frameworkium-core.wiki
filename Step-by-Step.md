@@ -17,23 +17,30 @@ You can either:
  * then add `C:\maven-3.2.5\bin` to your `PATH`
 
 ## Frameworkium
+either:
 1. Clone the latest `git clone https://github.com/robertgates55/frameworkium`
 2. Create a branch for your work `git checkout -b my_branch_name`
  * Tip: Understand [how to use git](http://git-scm.com/book/en/v2)
+or:
+1. Download the frameworkium-master zip file
+2. Extract the zip
 
 ### Eclipse Configuration
 * Import `eclipse-formatter.xml` in `Window -> Preferences -> Java -> Code Style -> Formatter`
 * Enable **Save Actions** in `Window -> Preferences -> Java -> Editor -> Save Actions`
 * Install TestNG `Help -> Eclipse Marketplace`. Search for TestNG and install
+ * Tip: If your environment uses a proxy to connect to the internet, you'll need to configure proxy settings in eclipse > preferences > general > network connections
 
 ### Import Project
 1. Import Frameworkium into Eclipse: `File -> Import` then select **Existing Maven Projects** and find your local frameworkium
  * Wait for maven to download the project dependencies
-
+  * Tip: If your environment uses a proxy to connect to the internet, you'll need to configure MAVEN's proxy settings, by editing the maven settings file (found in your maven folder) - to enable maven to get out to the internet to download the dependencies
+ 
 ### Sanity Check
 1. Expand the project to the 'tests' level
 2. Right click the `com/frameworkium/tests/web/TheInternetHerokuWebTest.java` file and choose `Run As -> TestNG Test`
  * The sample "The Internet" tests should now run
+  * Tip: If your environment uses a proxy, firefox will by default use whatever settings internet explorer is using for it's proxy - ensure the internet is accessible via IE first
 
 ### Your Tests
 
@@ -54,13 +61,3 @@ You can either:
  1. [Download PhantomJS](http://phantomjs.org/)
  2. Start PhantomJS in Remote WebDriver mode: `phantomjs --webdriver=9876`
  3. Run `mvn clean verify -Dbrowser=phantomjs -DgridURL=http://localhost:9876/wd/hub`
-
-## The Grid
-
-## Test Code Architecture
-
-### Test Scripts
-
-### Page Objects
-
-### Page Components
