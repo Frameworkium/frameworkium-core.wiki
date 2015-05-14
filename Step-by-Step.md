@@ -18,12 +18,13 @@ You can either:
 
 ## Frameworkium
 either:
-1. Clone the latest `git clone https://github.com/robertgates55/frameworkium`
-2. Create a branch for your work `git checkout -b my_branch_name`
- * Tip: Understand [how to use git](http://git-scm.com/book/en/v2)
+ 1. Clone the latest `git clone https://github.com/robertgates55/frameworkium`
+ 2. Create a branch for your work `git checkout -b my_branch_name`
+  * Tip: Understand [how to use git](http://git-scm.com/book/en/v2)
+
 or:
-1. Download the frameworkium-master zip file
-2. Extract the zip
+ 1. Download the frameworkium-master zip file
+ 2. Extract the zip
 
 ### Eclipse Configuration
 * Import `eclipse-formatter.xml` in `Window -> Preferences -> Java -> Code Style -> Formatter`
