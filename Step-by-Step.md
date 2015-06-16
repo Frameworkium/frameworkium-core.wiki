@@ -5,6 +5,12 @@ You can either:
 
 * Use our [Vagrant VM](https://github.com/robertgates55/frameworkium-vagrant)
 
+**OR** use chocolatey:
+
+ * Browse to [Chocolatey](https://chocolatey.org/)
+ * Open a cmd window as an admin & copy paste the `@powershell ....` text from the chocolatey homepage
+ * Once installed, run `choco install firefox jdk8 git eclipse maven -y`
+
 **OR** install:
 
 * [Firefox](https://www.mozilla.org/en-GB/firefox/new/)
