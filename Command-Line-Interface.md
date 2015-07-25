@@ -53,6 +53,11 @@ Running web tests on Firefox 34.0.5 with Selenium Grid:
 mvn clean verify -Dbrowser=firefox -DbrowserVersion=34.0.5 -DseleniumGridURL=http://localhost:4444/wd/hub
 ```
 
+Running test methods which match the pattern `testM*` on Firefox 36 with Selenium Grid and Capture:
+```bash
+mvn clean verify -Dtest=TestClass#testM* -Dbrowser=firefox -DbrowserVersion=36 -DseleniumGridURL=http://grid:4444/wd/hub -DsutName="My Project" -DsutVersion=0.0.1 -DcaptureURL=http://capture:5000
+```
+
 Running mobile web tests on Chrome, using their device emulation:
 ```bash
 mvn clean verify -Dbrowser=chrome -Ddevice="Apple iPad 3 / 4"
