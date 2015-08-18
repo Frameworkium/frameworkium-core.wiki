@@ -1,0 +1,1 @@
+This package contains the code which manages allure.properties to generate Allure reports.
