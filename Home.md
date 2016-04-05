@@ -1,1 +1,1 @@
-The Wiki from the frameworkium project should be used , not this one!
+This wiki contains info for frameworkium-core development. For frameworkium, see that github project's wiki instead.
