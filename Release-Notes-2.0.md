@@ -15,14 +15,14 @@
 * Rewrote Visibilty annotation parsing code:
   * Visibility annotations now work with `WebElement`s, `HtmlElement`s, `TypifiedElement`s and `List`s thereof.
 * Introduced `@ForceVisible` annotation. This should only be used as a _last resort_ when trying to make visible an element that is occluded or not displayed
- * Added Visibility class
-   * e.g. `new Visibility().forceVisible(element)`
- * New PageFactory method for specifiying timeout
-   * e.g. `PageFactory.get(Page.class, 60)` or `PageFactory.get(Page.class, "http://url", 60)`
+* Added Visibility class
+  * e.g. `new Visibility().forceVisible(element)`
+* New PageFactory method for specifiying timeout
+  * e.g. `PageFactory.get(Page.class, 60)` or `PageFactory.get(Page.class, "http://url", 60)`
 * Updated ngWebDriver and added method `waitForAngularRequestsToFinish()` to `BasePage` for use in page objects where necessary 
 * Send screenshots to Capture asynchronously i.e. no longer block test execution. 
- * REST API testing
-   * **TBC**
+* REST API testing
+  * **TBC**
 
 ## Minor Changes
 
