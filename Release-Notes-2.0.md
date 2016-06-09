@@ -7,22 +7,22 @@
   * `pages.internal.Invisible` -> `core.ui.annotations.Invisible`
   * `tests.internal.BaseTest` -> `core.ui.tests.BaseTest`
   * `pages.internal.PageFactory` -> `core.ui.pages.PageFactory`
-* Introduced `ForceVisible` visibility annotation which should only be used as a last resort when trying to make an element, which is normally occluded or not displayed, visible
-* Enforced only one Visibility related annotation per field i.e. one of `Visible`, `Invisible`, `ForceVisible`
-* Enforced only one TestID Annotation i.e. one of `TestCaseId` or `Issue`
-* Visibility annotations now work with `WebElement`s, `HtmlElement`s, `TypifiedElement`s and `List`s thereof.
+* Enforced only _one_ Visibility related annotation per field i.e. one of `@Visible`, `@Invisible`, `@ForceVisible`
+* Enforced only _one_ Test ID Annotation
+  * Either `@TestCaseId` or `@Issue`
 
 ### New/Improved Functionality of Note
- * Rewrote Visibilty annotation
+* Rewrote Visibilty annotation parsing code:
+  * Visibility annotations now work with `WebElement`s, `HtmlElement`s, `TypifiedElement`s and `List`s thereof.
+* Introduced `@ForceVisible` annotation. This should only be used as a _last resort_ when trying to make visible an element that is occluded or not displayed
  * Added Visibility class
    * e.g. `new Visibility().forceVisible(element)`
  * New PageFactory method for specifiying timeout
-   * e.g. `PageFactory.get(Page.class, 60)` or `PageFactory.get(Page.class, url, 60)`
- * REST API testing
-   * `com.frameworkium.core.api.services.BaseService`
-   * `ServiceFactory`
-* Updated ngWebDriver and added method `waitForAngularRequestsToFinish` to `BasePage`
+   * e.g. `PageFactory.get(Page.class, 60)` or `PageFactory.get(Page.class, "http://url", 60)`
+* Updated ngWebDriver and added method `waitForAngularRequestsToFinish()` to `BasePage` for use in page objects where necessary 
 * Send screenshots to Capture asynchronously i.e. no longer block test execution. 
+ * REST API testing
+   * **TBC**
 
 ## Minor Changes
 
@@ -30,5 +30,5 @@
 * Removed Eclipse Formatter
 * Updated all dependences to latest versions
 * Improved logging
-* Utilised more Java 8 goodness: Streams, lambdas etc.
+* Utilised more Java 8 goodness e.g. Streams and lambdas
 * Added tests to core to help prevent introduction of bugs
