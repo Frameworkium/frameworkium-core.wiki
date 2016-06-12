@@ -10,6 +10,7 @@
 * Enforced only _one_ Visibility related annotation per field i.e. one of `@Visible`, `@Invisible`, `@ForceVisible`
 * Enforced only _one_ Test ID Annotation
   * Either `@TestCaseId` or `@Issue`
+* Upgraded to RestAssured 3.0.0, see [release notes](https://github.com/rest-assured/rest-assured/wiki/ReleaseNotes30) for details
 
 ### New/Improved Functionality of Note
 * Rewrote Visibilty annotation parsing code:
@@ -22,7 +23,7 @@
 * Updated ngWebDriver and added method `waitForAngularRequestsToFinish()` to `BasePage` for use in page objects where necessary 
 * Send screenshots to Capture asynchronously i.e. no longer block test execution. 
 * REST API testing
-  * **TBC**
+  * Added new `BaseService` and `BaseTest` for API testing, for examples see the frameworkium repo.
 
 ## Minor Changes
 
