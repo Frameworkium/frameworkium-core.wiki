@@ -11,6 +11,7 @@
 * Enforced only _one_ Test ID Annotation
   * Either `@TestCaseId` or `@Issue`
 * Upgraded to RestAssured 3.0.0, see [release notes](https://github.com/rest-assured/rest-assured/wiki/ReleaseNotes30) for details
+* Updated AspectJ to 1.8.9 (clients need to update `aspectj.version` in your frameworkium `pom.xml`)
 
 ### New/Improved Functionality of Note
 * Rewrote Visibilty annotation parsing code:
@@ -24,7 +25,6 @@
 * Send screenshots to Capture asynchronously i.e. no longer block test execution. 
 * REST API testing
   * Added new `BaseService` and `BaseTest` for API testing, for examples see the frameworkium repo.
-* Updated AspectJ to 1.8.9 (clients need to update `aspectj.version` in your frameworkium `pom.xml`)
 
 ## Minor Changes
 
