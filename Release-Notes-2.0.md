@@ -23,6 +23,7 @@
   * e.g. `PageFactory.get(Page.class, 60)` or `PageFactory.get(Page.class, "http://url", 60)`
 * Updated ngWebDriver and added method `waitForAngularRequestsToFinish()` to `BasePage` for use in page objects where necessary 
 * Send screenshots to Capture asynchronously i.e. no longer block test execution. 
+* Added support for [Marionette](https://developer.mozilla.org/en-US/docs/Mozilla/QA/Marionette/WebDriver)
 * REST API testing
   * Added new `BaseService` and `BaseTest` for API testing, for examples see the frameworkium repo.
 
