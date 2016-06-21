@@ -22,3 +22,5 @@
 * Moved to travis-ci.org for CI
 * Added more unit tests to help prevent introduction of bugs
 * Switched to the 1.4.x branch of `allure-testng-adaptor` as it seems more recently active than 1.5.x
+* Updated jackson-annotations
+* Made groovy-all not just test scope, as it is needed by rest-assured and others
