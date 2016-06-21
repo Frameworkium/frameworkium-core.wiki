@@ -1,4 +1,4 @@
-# Frameworkium 2.0 Release Note
+# Frameworkium 2.0.0 Release Note
 ## Major Changes
 ### Client breaking changes
 * Change Java package structure, notably:
