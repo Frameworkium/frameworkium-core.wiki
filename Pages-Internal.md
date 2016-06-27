@@ -1,4 +1,4 @@
-This package contains the code which manages your page objects and element checking upon page load. Any documentation around how page objects are constructed inside frameworkium is found [here](https://github.com/robertgates55/frameworkium/wiki/Page-Objects).
+This package contains the code which manages your page objects and element checking upon page load. Any documentation around how page objects are constructed inside frameworkium is found [here](https://github.com/Frameworkium/frameworkium/wiki/Page-Objects).
 
 ##  BasePage.java
 This is the class which should be extended by every one of your page objects inside your automation project. This class will handle all the expected visible elements and any javascript frameworks like AngularJS. Due to being a key file, the methods are described below:
